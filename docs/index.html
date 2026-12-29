@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Erisevka Sans Sample</title>
+		<link rel="stylesheet" href="ErisevkaSans.css" />
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+
+	<body>
+		<div class="container">
+			<h1>Erisevka Sans</h1>
+
+			<div class="two-column-layout">
+				<section class="font-demo">
+					<h2>Weights</h2>
+					<div class="font-example">
+						<label>Thin (100)</label>
+						<p style="font-weight: 100" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Extra Light (200)</label>
+						<p style="font-weight: 200" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Light (300)</label>
+						<p style="font-weight: 300" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Semi Light (350)</label>
+						<p style="font-weight: 350" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example hl-green">
+						<label>Normal (400)</label>
+						<p style="font-weight: 400" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Book (450)</label>
+						<p style="font-weight: 450" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Medium (500)</label>
+						<p style="font-weight: 500" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Semi Bold (600)</label>
+						<p style="font-weight: 600" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Bold (700)</label>
+						<p style="font-weight: 700" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Extra Bold (800)</label>
+						<p style="font-weight: 800" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Heavy (900)</label>
+						<p style="font-weight: 900" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+				</section>
+
+				<div>
+					<section class="font-demo bigger">
+						<h2>Slopes</h2>
+					<div class="font-example hl-green">
+						<label>Normal</label>
+						<p style="font-style: normal" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Oblique</label>
+						<p style="font-style: oblique" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					<div class="font-example">
+						<label>Italic</label>
+						<p style="font-style: italic" contenteditable="true">Pack my box with five dozen liquor jugs</p>
+					</div>
+					</section>
+
+					<section class="font-demo">
+						<h2>Letters</h2>
+						<p class="letters">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br />abcdefghijklmnopqrstuvwxyz<br />0123456789 åäö ÅÄÖ<br />Il1| O0 @ # % &amp; * () [] {}</p>
+					</section>
+				</div>
+			</div>
+
+			<section class="font-demo">
+				<h2>Compared with Erisevka</h2>
+				<div class="compare">
+					<div>
+						<label>Erisevka Sans</label>
+						<p contenteditable="true">The build failed because the plan file was missing. I will still fill in the letter settings from the repository, then run all of the tests again and report the results.</p>
+					</div>
+					<div class="mono">
+						<label>Erisevka</label>
+						<p contenteditable="true">The build failed because the plan file was missing. I will still fill in the letter settings from the repository, then run all of the tests again and report the results.</p>
+					</div>
+				</div>
+			</section>
+
+			<section class="font-demo">
+				<h2>Reading</h2>
+				<article>
+					<h3>Why the build failed</h3>
+					<p>The build stopped because <code>private-build-plans.toml</code> was <strong>not in the repository</strong>. The file is listed in <code>.gitignore</code>, so Git never saved it. <em>The letter settings themselves are safe.</em></p>
+					<ul>
+						<li>Add the build plan to the repository.</li>
+						<li>Build the fonts again.</li>
+						<li>Compare the result with the <strong><em>installed</em></strong> version.</li>
+					</ul>
+					<pre><code>git add -f private-build-plans.toml
+npm run build -- contents::ErisevkaSans</code></pre>
+				</article>
+			</section>
+		</div>
+	</body>
+</html>
